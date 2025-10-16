@@ -42,9 +42,18 @@ const About = () => {
     </motion.div>
 
     <motion.p variants={fadeIn("","", 0.1, 1)}  className="mt-4 text-secondary text-[17px] 
-    max-w-3xl leading-[30px]"
+    max-w-3xl leading-[30px] whitespace-pre-line"
     >
-        some text
+        {`As a Computer Science Engineer with multidisciplinary expertise, I specialize in developing solutions for modern technological challenges. My approach focuses on adapting to emerging technologies that address the evolving needs of our society.
+
+        With comprehensive experience across various domains of computer science, I bring versatile skills in:
+
+        • Machine Learning Engineering & AI Solutions
+        • Mobile Development across Multiple Platforms
+        • Web Development & Modern Frameworks
+        • Cyber Security & Threat Analysis
+
+        My primary focus lies in artificial intelligence, particularly Large Language Models (LLMs). I'm passionate about contributing to the evolution of AI systems working to transform current Artificial Narrow Intelligence towards more generalized and sophisticated approaches that can solve complex, multifaceted problems across various domains.`}
     </motion.p>
 
 

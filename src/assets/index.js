@@ -20,6 +20,22 @@ import redux from "./tech/redux.png";
 import tailwind from "./tech/tailwind.png";
 import typescript from "./tech/typescript.png";
 import threejs from "./tech/threejs.svg";
+import n8n from "./tech/n8n.png";
+import Python from "./tech/Python.png";
+import Flutter from "./tech/Flutter.png";
+import CSharp from "./tech/CSharp.png";
+import FastApi from "./tech/FastApi.png";
+import ScikitLearn from "./tech/ScikitLearn.png";
+import TensorFlow from "./tech/TensorFlow.png";
+import Keras from "./tech/Keras.png";
+import TabibMeetPrensentation from "./tech/TabibMeetPrensentation.png";
+
+
+import apollo from "./company/apolo.png";
+import tabibmeet from "./company/tabibmeet.png";
+import ITrust from "./company/ITrust.png";
+import Teletic from "./company/Teletic.png";
+
 
 import meta from "./company/meta.png";
 import shopify from "./company/shopify.png";
@@ -49,11 +65,25 @@ export {
   nodejs,
   reactjs,
   redux,
+  n8n,
+  Python,
+  CSharp,
+  Flutter,
+  FastApi,
+  ScikitLearn,
+  TensorFlow,
+  Keras,
+
   tailwind,
   typescript,
   threejs,
   meta,
   shopify,
+  apollo,
+  tabibmeet,
+  ITrust,
+  Teletic,
+  TabibMeetPrensentation,
   starbucks,
   tesla,
   carrent,

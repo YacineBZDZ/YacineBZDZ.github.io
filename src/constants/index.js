@@ -15,6 +15,15 @@ import {
   git,
   figma,
   docker,
+  n8n,
+  Python,
+  CSharp,
+  Flutter,
+  FastApi,
+  ScikitLearn,
+  TensorFlow,
+  TabibMeetPrensentation,
+  Keras,
   meta,
   starbucks,
   tesla,
@@ -22,7 +31,11 @@ import {
   carrent,
   jobit,
   tripguide,
+  apollo,
   threejs,
+  tabibmeet,
+  ITrust,
+  Teletic
 } from "../assets";
 
 export const navLinks = [
@@ -41,33 +54,43 @@ export const navLinks = [
 ];
 
 const services = [
+   {
+    title: "MLOPs Engineer",
+    icon: creator,
+  },
   {
     title: "Web Developer",
     icon: web,
   },
   {
-    title: "React Native Developer",
+    title: "Mobile Developer",
     icon: mobile,
   },
   {
-    title: "Backend Developer",
+    title: "Full-Stack Developer",
     icon: backend,
   },
-  {
-    title: "Content Creator",
-    icon: creator,
-  },
+ 
 ];
 
 const technologies = [
-  {
-    name: "HTML 5",
-    icon: html,
+ {
+    name: "Python",
+    icon: Python,
+  },
+   {
+    name: "CSharp",
+    icon: CSharp,
   },
   {
-    name: "CSS 3",
-    icon: css,
+    name: "Flutter",
+    icon: Flutter,
   },
+    {
+    name: "FastApi",
+    icon: FastApi,
+  },
+
   {
     name: "JavaScript",
     icon: javascript,
@@ -79,6 +102,28 @@ const technologies = [
   {
     name: "React JS",
     icon: reactjs,
+  },
+    {
+    name: "ScikitLearn",
+    icon: ScikitLearn,
+  },
+   {
+    name: "TensorFlow",
+    icon: TensorFlow,
+  },
+
+  {
+    name: "n8n",
+    icon: n8n,
+  },
+  /*
+    {
+    name: "HTML 5",
+    icon: html,
+  },
+    {
+    name: "CSS 3",
+    icon: css,
   },
   {
     name: "Redux Toolkit",
@@ -100,14 +145,16 @@ const technologies = [
     name: "Three JS",
     icon: threejs,
   },
+    {
+    name: "figma",
+    icon: figma,
+  },*/
+
   {
     name: "git",
     icon: git,
   },
-  {
-    name: "figma",
-    icon: figma,
-  },
+
   {
     name: "docker",
     icon: docker,
@@ -116,55 +163,60 @@ const technologies = [
 
 const experiences = [
   {
-    title: "React.js Developer",
-    company_name: "Starbucks",
-    icon: starbucks,
-    iconBg: "#383E56",
-    date: "March 2020 - April 2021",
+    title: "MLOPS Intern",
+    company_name: "Apollo Green Solutions",
+    icon: apollo,
+    iconBg: "#151CBF",
+    date: "Septebmer 2025 - January 2026 (6 months)",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Developing and maintaining pipelines to improve the models integration in the platform.",
+      "Improving the platform by Implementing responsive design and ensuring cross-browser compatibility.",
     ],
   },
   {
-    title: "React Native Developer",
-    company_name: "Tesla",
-    icon: tesla,
-    iconBg: "#E6DEDD",
-    date: "Jan 2021 - Feb 2022",
+    title: "Mobile Developer Intern",
+    company_name: "Medical Office",
+    icon: tabibmeet,
+    iconBg: "#169420",
+    date: "January 2025 - April 2025 (4 months)",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
+      "Development of a cross-platform mobile application for online medical appointment management.",
+      "Project Planning: Analysis of technologies (programming languages, frameworks, databases) and hosting options, selection of the most suitable solutions, design of UML diagrams to model the application architecture.",
       "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Features: CRUD operations, secure authentication system, management of distinct user sessions, advanced encryption using JSON Web Token (JWT), appointment scheduling logic, integration of WebSockets for real-time updates, availability management, two-factor authentication (2FA), Integrating Push Notifications, compliance with HIPAA and GDPR regulations.",
+      "Related Technologies: Flutter, FastAPI , PostgreSQL.",
+
+
     ],
   },
   {
-    title: "Web Developer",
-    company_name: "Shopify",
-    icon: shopify,
-    iconBg: "#383E56",
-    date: "Jan 2022 - Jan 2023",
+    title: "Soc Analyst",
+    company_name: "ITrust",
+    icon: ITrust,
+    iconBg: "#FFFFFF",
+    date: "January 2024 - April 2024 (4 months)",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Supervised the network infrastructure of multiple client organizations.",
+      "Identified, analyzed, and assessed security events.",
+      "Reported security incidents and provided immediate recommendations for mitigation.",
+      " Assisted in incident response and resolution processes Contributed to the implementation of detection services (SIEM, EDR, etc.).",
+      "Participated in the development and maintenance of event correlation rules.",
+      "Contributed to continuous threat intelligence and monitoring efforts.",
+
+    
     ],
   },
   {
     title: "Full stack Developer",
-    company_name: "Meta",
-    icon: meta,
-    iconBg: "#E6DEDD",
-    date: "Jan 2023 - Present",
+    company_name: "Teletic",
+    icon: Teletic,
+    iconBg: "#FFFFFF",
+    date: "April 2023 - June 2023 (3 months)",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Developing and maintaining web applications for managing electronic payment terminals.",
+      "Project planning : design using UML diagrams.",
+      "Implementation of core functionalities: CRUD operations, Authentication system with advanced encryption (JSON Web Token), Separate sessions for different user roles, File upload and transfer, Integration of location tracking on a map.",
+      "Related Technologies:Spring Boot, Spring Security, Angular.",
     ],
   },
 ];
@@ -198,27 +250,27 @@ const testimonials = [
 
 const projects = [
   {
-    name: "Car Rent",
+    name: "TabibMeet",
     description:
-      "Web-based platform that allows users to search, book, and manage car rentals from various providers, providing a convenient and efficient solution for transportation needs.",
+      "Web-based platform that allows users to search, book, and manage Appointments.",
     tags: [
       {
-        name: "react",
+        name: "Flutter",
         color: "blue-text-gradient",
       },
       {
-        name: "mongodb",
+        name: "FasApi",
         color: "green-text-gradient",
       },
       {
-        name: "tailwind",
+        name: "Postgresql",
         color: "pink-text-gradient",
       },
     ],
-    image: carrent,
-    source_code_link: "https://github.com/",
+    image: TabibMeetPrensentation,
+    source_code_link: "https://www.tabibmeet.com/",
   },
-  {
+  /*{
     name: "Job IT",
     description:
       "Web application that enables users to search for job openings, view estimated salary ranges for positions, and locate available jobs based on their current location.",
@@ -259,7 +311,7 @@ const projects = [
     ],
     image: tripguide,
     source_code_link: "https://github.com/",
-  },
+  },*/
 ];
 
 export { services, technologies, experiences, testimonials, projects };
