@@ -32,6 +32,25 @@
     #000000
   ); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
 }
+.my-image {
+  border-radius: 50px;
+  background: linear-gradient(90deg, rgba(0, 255, 240, 0.5) 0%, rgba(128, 77, 238, 0.5) 90%);   
+}
+.my-image-wrapper {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 70px;
+  transform: perspective(600px) rotateY(-20deg) scale(1.05);
+  z-index: 10;
+  transition: transform 0.5s cubic-bezier(.25,.8,.25,1), box-shadow 0.4s cubic-bezier(.25,.8,.25,1);
+}
+.my-image-wrapper:hover {
+  transform: perspective(600px) rotateY(-0deg) scale(1.12);
+}
 
 .violet-gradient {
   background: #804dee;
