@@ -2,6 +2,8 @@ import React from 'react'
 import  {motion}  from 'framer-motion'
 import { styles } from '../styles'
 import { ComputersCanvas } from './canvas'
+import yacine4 from '../assets/yacine4.png';
+
 const Hero = () => {
   return (
     <section className="relative w-full h-screen mx-auto mx-auto">
@@ -9,8 +11,7 @@ const Hero = () => {
        max-w-7xl mx-auto flex 
        flex-row items-start gap-5`} >
         <div  className="my-image-wrapper">
-          <img  className='my-image' src="./src/assets/yacine4.png" />
-        </div>
+          <img className='my-image' src={yacine4} />        </div>
         {/*line and circle*/}
           <div className="flex flex-col justify-center items-center mt-5">
               <div className="w-5 h-5 rounded-full bg-[#915eff]" /> 
