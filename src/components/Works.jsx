@@ -9,7 +9,7 @@ import { desc } from 'framer-motion/client';
 
 
 
-const ProjectCard = ({index, name, description, tags, image, source_code_link}) => {
+const ProjectCard = ({index, name, description, tags, image, source_code_link, demo_link}) => {
   return (
     <motion.div variants={fadeIn("up", "spring", index*0.5, 0.75)} >
       
@@ -48,6 +48,14 @@ const ProjectCard = ({index, name, description, tags, image, source_code_link}) 
             
           </div>
                 <div className='mt-5'>
+                  {demo_link && (
+                    <button 
+                      onClick={() => window.open(demo_link, "_blank")}
+                      className='w-full px-4 py-2 bg-green-500 hover:bg-green-600 text-white rounded-lg text-sm font-semibold transition-colors duration-200 mb-3'
+                    >
+                      View Demo
+                    </button>
+                  )}
                   <h3 className='text-white font-bold text-[24px]'>
                     {name}
                   </h3>

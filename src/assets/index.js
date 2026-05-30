@@ -4,6 +4,7 @@ import creator from "./creator.png";
 import mobile from "./mobile.png";
 import web from "./web.png";
 import github from "./github.png";
+import Link from "./link.png";
 import menu from "./menu.svg";
 import close from "./close.svg";
 
@@ -28,7 +29,10 @@ import FastApi from "./tech/FastApi.png";
 import ScikitLearn from "./tech/ScikitLearn.png";
 import TensorFlow from "./tech/TensorFlow.png";
 import Keras from "./tech/Keras.png";
-import TabibMeetPrensentation from "./tech/TabibMeetPrensentation.png";
+import DiabetesPresentation from "./tech/DiabetesPresentation.png";
+import TitanicPresentation from "./tech/TitanicPresentation.png";
+import HousePricesPresentation from "./tech/HousePricesPresentation.png";
+
 
 
 import apollo from "./company/apolo.png";
@@ -46,6 +50,22 @@ import carrent from "./carrent.png";
 import jobit from "./jobit.png";
 import tripguide from "./tripguide.png";
 
+import Mlops from "./Certifications/MLOPS.png"
+import MLSpecialization from "./Certifications/MLSpecialization.png"
+import DLSpecialization from "./Certifications/DLSpecialization.png"
+import NeuralNetworks from "./Certifications/NeuralNetworksandDeepLearning.png"
+import ImprovingDeepNeuralNetworksCertificate from "./Certifications/ImprovingDeepNeuralNetworksCertificate.png"
+import StructuringMachineLearningProjects from "./Certifications/StructuringMachineLearningProjects.png"
+import ConvolutionalNeuralNetworks from "./Certifications/ConvolutionalNeuralNetworks.png"
+import SequenceModels from "./Certifications/SequenceModels.png"
+import MVTEC from "./tech/MVTecADPrsentation.png"
+
+
+import UnsupervisedLearning from "./Certifications/UnsupervisedLearning.png"
+import ALAlgo from "./Certifications/ALAlgo.png"
+import SuprvisedML from "./Certifications/SuprvisedML.png"
+import EcommerceWebSite from "./Ecommerce_WebSite.png"
+import CESI from "./cesi_logo.png"
 export {
   logo,
   backend,
@@ -83,10 +103,28 @@ export {
   tabibmeet,
   ITrust,
   Teletic,
-  TabibMeetPrensentation,
+  DiabetesPresentation,
+  TitanicPresentation,
+  HousePricesPresentation,
+  MVTEC,
   starbucks,
   tesla,
   carrent,
   jobit,
   tripguide,
+  Link,
+
+  Mlops,
+  MLSpecialization,
+  DLSpecialization,
+  UnsupervisedLearning,
+  ALAlgo,
+  SuprvisedML,
+  NeuralNetworks,
+  ImprovingDeepNeuralNetworksCertificate,
+  StructuringMachineLearningProjects,
+  ConvolutionalNeuralNetworks,
+  SequenceModels,
+  EcommerceWebSite,
+  CESI
 };
