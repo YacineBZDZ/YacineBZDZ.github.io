@@ -9,7 +9,12 @@ import { desc } from 'framer-motion/client';
 
 const CertificationsCard = ({index, name, description, tags, image, source_code_link}) => {
 return (
-    <motion.div variants={fadeIn("up", "spring", index*0.5, 0.75)} >
+    <motion.div
+      variants={fadeIn("up", "spring", (index % 4) * 0.2, 0.75)}
+      initial="hidden"
+      whileInView="show"
+      viewport={{ once: true, amount: 0.25 }}
+    >
       
       <Tilt 
           options={{

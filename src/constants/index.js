@@ -71,7 +71,7 @@ export const navLinks = [
 
 const services = [
    {
-    title: "Machine Learning Engineer",
+    title: "Machine Learning & Deep Learning Engineer",
     icon: creator,
   },
   {
